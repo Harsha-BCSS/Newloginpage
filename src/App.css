@@ -1,0 +1,173 @@
+/* class names always starts with a dot */
+.abc {
+    color: red;
+}
+
+.center {
+    text-align: center;
+}
+
+/* div => to apply css to all inner elements in one shot */
+
+/* box model
+    1. border => thickness style color
+    2. padding => space inside the border
+    3. margin => 
+*/
+
+
+.box {
+    border: 1px solid lightgray;
+    width: 300px;
+    padding: 10px;
+    margin: 60px;
+    border-radius: 24px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.box-img {
+    width: 100%;
+    border-radius: 14px;
+}
+
+.btn {
+    border: 1px solid lightgray;
+    background-color: #fff;
+    padding: 12px 26px;
+    font-size: 16px;
+    border-radius: 80px;
+}
+
+
+.card {
+    width: 248px;
+    padding: 10px;
+    border: 1px solid #e3e3e3;
+    border-radius: 24px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 14px;
+}
+
+.parent {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* justify-content is used to move the flex elements in the horizontal direction */
+
+
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.animation{
+    animation: alternate;
+}
+
+@media (max-width:768px){
+   .hide{
+    display:none;
+   } 
+}
+
+body {
+    background-color: #f2f2f2;
+    font-family: 'RobotoDraft', 'Roboto', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h5 {
+    margin: 0px;
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+p {
+    font-size: 12px;
+}
+
+.center {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.property-card {
+    height: 18em;
+    width: 14em;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 15px 15px 27px #e1e1e3, -15px -15px 27px #ffffff;
+}
+
+.property-image {
+    height: 6em;
+    width: 14em;
+    padding: 1em 2em;
+    position: absolute;
+    top: 0px;
+    transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+    background-image: url('https://cdn.photographylife.com/wp-content/uploads/2017/01/What-is-landscape-photography.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.property-description {
+    background-color: #FAFAFC;
+    height: 12em;
+    width: 14em;
+    position: absolute;
+    bottom: 0em;
+    transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+    padding: 0.5em 1em;
+    text-align: center;
+}
+
+.property-social-icons {
+    width: 1em;
+    height: 1em;
+    background-color: black;
+    position: absolute;
+    bottom: 1em;
+    left: 1em;
+    transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* Hover Effects */
+
+.property-card:hover .property-description {
+    height: 0em;
+    padding: 0px 1em;
+}
+
+.property-card:hover .property-image {
+    height: 18em;
+}
+
+.property-card:hover .property-social-icons {
+    background-color: white;
+}
+
+.property-card:hover .property-social-icons:hover {
+    background-color: blue;
+    cursor: pointer;
+}
